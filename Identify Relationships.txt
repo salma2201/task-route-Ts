@@ -1,0 +1,4 @@
+Inheritance:Admin inherits from User using extends.
+Composition:A NoteBook contains multiple Note objects.
+Aggregation:A User can own multiple notebooks,Notebooks can exist independently of the user.
+Association:Each Note has an author (User),The note is associated with the user who created it.
